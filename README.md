@@ -2,7 +2,7 @@
 
 # OpenCanvas
 
-Live product and technical pages: [OpenCanvas on Shutter Island](https://opencanvas.shutterisland.in/) · [GitHub Pages](https://vijay-janarthanan.github.io/OpenCanvas/) · [Cosmotune app](https://cosmotune.shutterisland.in/). Cosmotune's current 1.0.10 source uses a 4:5 portrait viewport; MP4 recovery, alternate-stream retry, search timing and film-abbreviation repairs are now in the core source. Its forward-only map guard remains a host integration choice. See [integration scope](docs/SMART_FRAMING.md#cosmotune-host-updates) before assuming a published library artifact includes them.
+[Official OpenCanvas website](https://opencanvas.shutterisland.in/) · [Try the browser lab](https://opencanvas.shutterisland.in/lab.html#try) · [Cosmotune app](https://cosmotune.shutterisland.in/). See the [host integration notes](docs/SMART_FRAMING.md#cosmotune-host-updates) for the features available in Cosmotune and the OpenCanvas library.
 
 > **The official music video of any song, playing full-screen behind your player and locked to the song — it jumps when the user seeks, starts with the next track, and never loops. Runs inside your app on Android and desktop JVM: no server, no helper process, no API key.**
 > *Written by **Vijay Janarthanan**, Full Stack Developer • Apache 2.0*
@@ -12,9 +12,9 @@ Live product and technical pages: [OpenCanvas on Shutter Island](https://opencan
 [![Desktop JVM](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://www.jetbrains.com/lp/compose-multiplatform/)
 [![Backend](https://img.shields.io/badge/Backend-none-success.svg)]()
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-[![Docs](https://img.shields.io/badge/Docs-Website-brightgreen.svg)](https://vijay-janarthanan.github.io/OpenCanvas/)
+[![Docs](https://img.shields.io/badge/Docs-Website-brightgreen.svg)](https://opencanvas.shutterisland.in/)
 
-<p align="center"><a href="https://vijay-janarthanan.github.io/OpenCanvas/#try"><img src="https://img.shields.io/badge/%E2%96%B6%20Try%20it%20live-in%20your%20browser-7c3aed?style=for-the-badge" alt="Try it live in your browser" /></a></p>
+<p align="center"><a href="https://opencanvas.shutterisland.in/lab.html#try"><img src="https://img.shields.io/badge/%E2%96%B6%20Try%20it%20live-in%20your%20browser-7c3aed?style=for-the-badge" alt="Try it live in your browser" /></a></p>
 
 ---
 
@@ -63,7 +63,7 @@ A streaming app knows the song it is playing. OpenCanvas finds that song's **off
 - **Local faces and body context:** YuNet plus YOLOX-Nano operate on the player's uncropped decoded frames. The camera follows within a shot, resets at cuts/seeks, and fits the full frame for groups or uncertain scenes.
 - **Shared rendering geometry:** actual source/container dimensions, both focal axes and versioned crop trajectories work across Android and desktop. A bounded worker adapts its sampling rate to inference cost.
 
-[Integration guide and measured limits](docs/SMART_FRAMING.md) · [Current validation report](docs/VALIDATION_2026-10-23.md) · [Interactive framing-policy comparison](https://vijay-janarthanan.github.io/OpenCanvas/#smart-framing)
+[Integration guide and measured limits](docs/SMART_FRAMING.md) · [Current validation report](docs/VALIDATION_2026-10-23.md) · [Interactive framing-policy comparison](https://opencanvas.shutterisland.in/lab.html#smart-framing)
 
 These APIs are in the current source; the older 1.0.0 artifact below predates them. Native detector support is Android/JVM. The browser comparison runs the same camera policy with illustrated detection boxes. Physical-device battery/thermal measurements remain outstanding.
 
@@ -73,7 +73,7 @@ Live discovery on 26 October 2026 aligned film clips for *Nilaave Vaa* (Mouna Ra
 
 ## 📲 Try it
 
-**In your browser, nothing to install: [Try it live](https://vijay-janarthanan.github.io/OpenCanvas/#try).** The engine is compiled to JavaScript and runs in the page: pick a real song and its official video plays behind it, held on the song's second as you seek; or let it measure a pair of MP4 files (a sample, or your own) from their headers.
+**In your browser, nothing to install: [Try it live](https://opencanvas.shutterisland.in/lab.html#try).** The engine is compiled to JavaScript and runs in the page: pick a real song and its official video plays behind it, held on the song's second as you seek; or let it measure a pair of MP4 files (a sample, or your own) from their headers.
 
 Demo builds of BitChord with OpenCanvas are on the **[Releases page](https://github.com/Vijay-Janarthanan/OpenCanvas/releases)**:
 
@@ -127,7 +127,7 @@ The sync/stream baseline below was measured on one Windows 11 machine before the
 | Song-to-video map ready | 596 ms | **954 ms** | 1 139 ms | 1 688 ms |
 | Same song, map already cached | | **0–25 ms** | | |
 
-English (8), Hindi (2), Tamil (2), Telugu (1), Korean (2), Spanish (1); songs from 2000 to 2022; full table with every title, offset and confidence in the [docs](https://vijay-janarthanan.github.io/OpenCanvas/#benchmarks). Offsets are what the map found: *Blinding Lights* starts 22.1 s into its video, *Dynamite* 22.8 s, *STAY* 19.4 s, *Kala Chashma* 17.0 s; for many songs the video carries the same master and the offset is 0.
+English (8), Hindi (2), Tamil (2), Telugu (1), Korean (2), Spanish (1); songs from 2000 to 2022; full table with every title, offset and confidence in the [docs](https://opencanvas.shutterisland.in/lab.html#benchmarks). Offsets are what the map found: *Blinding Lights* starts 22.1 s into its video, *Dynamite* 22.8 s, *STAY* 19.4 s, *Kala Chashma* 17.0 s; for many songs the video carries the same master and the offset is 0.
 
 ### Getting the stream — the same 720p file (18 MiB, 263 s)
 
@@ -288,7 +288,7 @@ Bring your own resolver by implementing [`StreamBackend`](packages/opencanvas-co
 | Looping canvas mode (YouTube "Most Replayed" window) | 🟡 unchanged from 1.0, not covered by the new benchmarks | JVM / Android |
 | Subject-aware framing (YuNet + YOLOX-Nano, shot-local camera, full-frame fallback) | 🟡 current source; real inference/policy tests, physical Android validation outstanding | Android/JVM; shared camera-policy browser demo |
 | Community maps (`opencanvas-db`) | 🟡 wired in; no maps published yet | CDN |
-| Browser engine (Kotlin/JS: `measure`, `WebCanvasPolicy`) | 🟢 measures a pair of MP4 files from their headers and keeps a `<video>` on the song; runs the [live demo](https://vijay-janarthanan.github.io/OpenCanvas/#try) (`tools/build-web-engine.sh`) | Browsers, Node |
+| Browser engine (Kotlin/JS: `measure`, `WebCanvasPolicy`) | 🟢 measures a pair of MP4 files from their headers and keeps a `<video>` on the song; runs the [live demo](https://opencanvas.shutterisland.in/lab.html#try) (`tools/build-web-engine.sh`) | Browsers, Node |
 | `@opencanvas/core` (TypeScript) and `open_canvas` (Dart) | 🟡 map and policy ported and tested against the same [vectors](packages/conformance/sync-vectors.json) as Kotlin, plus crop kinematics and a view; **no resolver or measuring** (use the Kotlin core or the browser engine) | React Native / Web / Flutter |
 | iOS | 🔵 not started (the engine needs a Kotlin/Native port of the HTTP and storage parts) | |
 | [`tools/opencanvas-stream-server`](tools/opencanvas-stream-server) | optional reference tool; **no app needs it** | Python |
