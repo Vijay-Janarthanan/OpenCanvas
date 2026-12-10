@@ -2,7 +2,7 @@
 
 # OpenCanvas
 
-[Official OpenCanvas website](https://opencanvas.shutterisland.in/) · [Try the browser lab](https://opencanvas.shutterisland.in/lab.html#try) · [Cosmotune app](https://cosmotune.shutterisland.in/). See the [host integration notes](docs/SMART_FRAMING.md#cosmotune-host-updates) for the features available in Cosmotune and the OpenCanvas library.
+[Official OpenCanvas website](https://opencanvas.shutterisland.in/) · [Kotlin and browser integration](https://opencanvas.shutterisland.in/integration.html) · [Try the browser lab](https://opencanvas.shutterisland.in/lab.html#try) · [Cosmotune app](https://cosmotune.shutterisland.in/). See the [host integration notes](docs/SMART_FRAMING.md#cosmotune-host-updates) for the features available in Cosmotune and the OpenCanvas library.
 
 > **The official music video of any song, playing full-screen behind your player and locked to the song — it jumps when the user seeks, starts with the next track, and never loops. Runs inside your app on Android and desktop JVM: no server, no helper process, no API key.**
 > *Written by **Vijay Janarthanan**, Full Stack Developer • Apache 2.0*
